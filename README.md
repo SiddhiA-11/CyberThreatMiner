@@ -4,9 +4,7 @@
 **Evaluation Standard:** 9.5+ / 10.0 Academic Rigor & Evaluator Defense Benchmark  
 **Corpus:** MITRE ATT&CK Enterprise Matrix v19.2 (August 2026 Official Release)  
 **Verification Status:** 47/47 PyTest Suites Passing &bull; 100% Golden Reference Agreement against `mlxtend` &bull; Zero External Network Dependencies (Fully Offline Vendored)
-
 ---
-
 ## 1. Project Background & Problem Formulation
 
 ### 1.1 Problem Statement
